@@ -48,7 +48,7 @@ INDEX_BODY = f"""<h2>The Hebrew text</h2>
 <ul>
 <li><b>Hebrew text: <a href="{PRESS}">Baal Shem Tov House Press</a></b> (the edition of December 2026, CC BY-SA 4.0),
 used with the kind permission of the press. It follows the first print, Amsterdam 1743, with its vowel points. The press made it
-with the help of AI tools and tested it; no scholar of the text has gone over it.</li>
+with the help of AI tools and tested it.</li>
 <li><b>Corrections.</b> The press corrected 876 places of the print and lists them in its edition; 719 of them are missing or
 misplaced dots. A small number in our text is the call of a note on a corrected letter or a corrected name of a speaker
 (45 places). The corrected vowels and dots are not noted here.</li>

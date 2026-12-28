@@ -13,7 +13,7 @@ compared each part with the Hebrew.
 ## The Hebrew text
 
 **Hebrew text: [Baal Shem Tov House Press](https://baalshemtovhouse.com/manuscripts/la-yesharim-tehillah)** (December 2026, CC BY-SA 4.0), used with permission. It follows the first print
-([HebrewBooks 43065](https://hebrewbooks.org/43065)). It was read with the help of AI tools and tested; no scholar of the text has gone over it. The press lists its 876 corrections in its own edition; the
+([HebrewBooks 43065](https://hebrewbooks.org/43065)). It was read with the help of AI tools and tested. The press lists its 876 corrections in its own edition; the
 reader has a note for each corrected letter and speaker's name.
 The front matter (PDF pages 2–9) is our own transcription: `source/front-matter-1743.txt`.
 

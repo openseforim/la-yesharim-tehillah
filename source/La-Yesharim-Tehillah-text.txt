@@ -4,7 +4,7 @@ Licence for this text: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/
 Text of our edition of December 2026, 1383 verse lines (a line shared by two speakers is counted twice).
 
 It follows the first print, Amsterdam 1743. Corrected letters, vowels and dots are listed in the second file.
-It was read with the help of AI tools and tested; no scholar of the text has gone over it. Please tell us what you find: office@baalshemtovhouse.com
+It was read with the help of AI tools and tested. Please tell us what you find: office@baalshemtovhouse.com
 
 KEY
 @PAGE n    page n of the PDF of the 1743 print, HebrewBooks 43065
