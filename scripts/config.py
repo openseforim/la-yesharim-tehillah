@@ -88,6 +88,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 28, "kind": "translation",
                 "translation, ed. Ezra Brand. Open Seforim",
         "url": "https://openseforim.org/la-yesharim-tehillah/",
         "repo": "https://github.com/openseforim/la-yesharim-tehillah",
+        "doi": "10.5281/zenodo.25716060",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # --- the names and lines of the pages (read by the build kit's play builder, oskit.play) ---
