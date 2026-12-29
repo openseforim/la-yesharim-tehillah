@@ -9,7 +9,7 @@ prose, 4 the speakers). Acts and scenes have the author's own numbers from his g
 Act 1, scene 1, and the second printed heading of Act 1, scene 5 ("ילך המון ...") is a stage direction in that scene.
 "pages": [line index in the block, page of the PDF]. The press's marks > (an indented line) and + (a line shared by two
 speakers) are kept in "indent" and "shared"; the reader does not show them.
-A note is made for each corrected letter, name and speaker (kinds "letter" and "name"; 47), not for vowels and dots."""
+A note is made for each corrected letter, name and speaker (kinds "letter" and "name"; 46 notes), not for vowels and dots."""
 import csv
 import json
 import re

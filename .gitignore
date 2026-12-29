@@ -4,6 +4,4 @@ logs/
 # built by GitHub Actions (.github/workflows/build.yml), not committed
 docs/*.html
 docs/work.json
-
-# the list of corrections of Baal Shem Tov House Press, with their reasons: theirs, not published here
-source/La-Yesharim-Tehillah-corrections.tsv
+docs/corrections.tsv

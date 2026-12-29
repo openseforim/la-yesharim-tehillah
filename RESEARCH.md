@@ -21,8 +21,8 @@
 ## The Hebrew text
 - **Base: Baal Shem Tov House Press**, edition of December 2026: [page of the book](https://baalshemtovhouse.com/manuscripts/la-yesharim-tehillah), opened. The press gave permission by e-mail on
   27-Dec-2026 to publish its text (with the vowels) with our translation under CC BY-SA 4.0; it asks for the credit "Hebrew text: Baal Shem Tov House Press" with a link to that page. Not covered: its
-  explanations, word notes, drawings and page design. The press also sent its list of 876 corrections (15 of them "probable"); it is on
-  disk, not in this repository, because it holds the reasons of the press.
+  explanations, word notes, drawings and page design. The press also sent its list of corrections (877, 15 of them "probable"), and on 28-Dec-2026 it gave
+  permission by e-mail to publish the list as "Corrections: Baal Shem Tov House Press".
 - The press compared the text with Berlin 1780, [HebrewBooks 66271](https://hebrewbooks.org/66271) (not opened by us).
 - Other typed texts: Project Ben-Yehuda has the play; the press lists places where it differs from the first print. Not used here.
 - S. Ginzburg's edition: *Sefer ha-Maḥazot* (Tel Aviv: Dvir, 1927), see `migdal-oz\RESEARCH.md`. Not used here.

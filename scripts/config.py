@@ -49,9 +49,9 @@ INDEX_BODY = f"""<h2>The Hebrew text</h2>
 <li><b>Hebrew text: <a href="{PRESS}">Baal Shem Tov House Press</a></b> (the edition of December 2026, CC BY-SA 4.0),
 used with the kind permission of the press. It follows the first print, Amsterdam 1743, with its vowel points. The press made it
 with the help of AI tools and tested it.</li>
-<li><b>Corrections.</b> The press corrected 876 places of the print and lists them in its edition; 719 of them are missing or
-misplaced dots. A small number in our text is the call of a note on a corrected letter or a corrected name of a speaker
-(45 places). The corrected vowels and dots are not noted here.</li>
+<li><b>Corrections.</b> The press corrected 877 places of the print; 719 of them are missing or misplaced dots. The whole list, with
+the reasons, is here: <a href="corrections.html">Corrections: Baal Shem Tov House Press</a>. A small number in our text is the call
+of a note on a corrected letter or a corrected name of a speaker (46 places).</li>
 <li><b>The front matter</b> (part 1: title page, dedication, the author's guide, the parable in prose, the speakers) is not in the
 text of the press. We transcribed it from the scan. The print has no vowels there.</li>
 <li><b>Scan:</b> the print of the press of the orphans of Solomon Proops, <a href="https://hebrewbooks.org/43065">HebrewBooks 43065</a>.
@@ -89,6 +89,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 28, "kind": "translation",
         "url": "https://openseforim.org/la-yesharim-tehillah/",
         "repo": "https://github.com/openseforim/la-yesharim-tehillah",
         "doi": "10.5281/zenodo.25716060",
+        "text_credit": {"label": "Hebrew text: Baal Shem Tov House Press", "url": PRESS, "not_for": ["part-01.html"]},
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # --- the names and lines of the pages (read by the build kit's play builder, oskit.play) ---
